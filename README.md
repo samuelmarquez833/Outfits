@@ -1,36 +1,15 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+este proyecto me sirve para aprovehcar mejro mi ropa, no me interesa publicarlo poor que se que bya existe y ademas mucha gente que se lo he mostrado simeplmente no lo usarian, pero pues a mi si me gusta este fomato de combinar ropa
+por esto mismo el proyecto solo peudo acceder yo y a quien le de acceso yo para uqe vea msi outfits y me ayude a crear unos
 
-## Getting Started
+me dio absolutamente igual el frontend, me lo hizo la ia con un par de descripcciones
 
-First, run the development server:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+solo queioro el backend, no es para cerrar bakcend como tal pero si en bass a esto esotooy haciendo MI MAPA
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+hablanod dle stack o como tengo planeado el backend 
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+ps tnego la base de datos que disenio la ia por que no me importa disneiar los cambopos de la base de datos, si fuera mas complejo si me meteria a ver que tipo de consulta a hacer o un poco la arquitecutra de como se estan conectando las cosas o resolver problemas, pero aja... luego 
+solo tneemos el backend hecho con express con los metodoso 
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+usamos unadb en express ... aunque igual hay db local pero no se como funciona eso... 
+ y el login es senciloo por el metodo de ... 
