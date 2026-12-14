@@ -1,6 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
+  // Produce archivos estáticos planos (carpeta out/) en vez de necesitar
+  // el servidor de Next corriendo. Express los sirve en producción.
+  output: "export",
   turbopack: {
     rules: {
       "*.css": {

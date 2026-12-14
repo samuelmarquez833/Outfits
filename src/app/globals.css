@@ -1,26 +1,136 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-dm-sans), sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
+/* Design tokens — exportados de Claude Design. No inventar colores fuera de aquí. */
+:root {
+  --bg: oklch(0.11 0.008 220);
+  --bg2: oklch(0.13 0.008 220);
+  --bg3: oklch(0.14 0.006 220);
+  --bg4: oklch(0.16 0.008 220);
+  --bg5: oklch(0.18 0.008 220);
+  --border: oklch(0.2 0.005 220);
+  --border2: oklch(0.5 0.005 220);
+  --border3: oklch(0.5 0.005 220);
+  --text: oklch(1 0 0);
+  --text2: oklch(0.97 0 0);
+  --text3: oklch(0.95 0 0);
+  --text4: oklch(0.92 0 0);
+  --text5: oklch(0.9 0 0);
+  --text6: oklch(0.88 0 0);
+  --text7: oklch(0.9 0 0);
+  --accent: oklch(0.78 0.12 85);
+  --accent-hover: oklch(0.83 0.14 85);
+  --accent-bg: oklch(0.78 0.12 85 / 0.15);
+  --danger: oklch(0.85 0.05 15);
+  --danger-hover: oklch(0.95 0.08 15);
+  --danger-bg: oklch(0.2 0.02 15);
+  --success-bg: oklch(0.18 0.04 150);
+  --success-text: oklch(0.8 0.08 150);
+  --dirty-bg: oklch(0.22 0.02 40);
+  --dirty-text: oklch(0.75 0.08 40);
+  --overlay: oklch(0 0 0 / 0.3);
+  --overlay-btn: oklch(0.2 0 0 / 0.8);
+  --shadow: oklch(0 0 0 / 0.4);
+  --shadow-lg: oklch(0 0 0 / 0.5);
+  --login-btn-bg: oklch(0.97 0 0);
+  --login-btn-text: oklch(0.15 0 0);
+  --avatar-text: oklch(0.15 0 0);
+  --upload-hover-bg: oklch(0.15 0.01 85 / 0.1);
+  --hover-bg: oklch(0.2 0.01 220);
+  --hover-bg2: oklch(0.25 0.01 220);
+  --photo-label: oklch(1 0 0 / 0.5);
+  --photo-label2: oklch(1 0 0 / 0.6);
+  --photo-label3: oklch(1 0 0 / 0.7);
+}
+
+@media (prefers-color-scheme: light) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --bg: oklch(0.97 0.005 220);
+    --bg2: oklch(0.98 0.003 220);
+    --bg3: oklch(0.94 0.005 220);
+    --bg4: oklch(0.92 0.005 220);
+    --bg5: oklch(0.96 0.005 220);
+    --border: oklch(0.88 0.005 220);
+    --border2: oklch(0.84 0.005 220);
+    --border3: oklch(0.86 0.005 220);
+    --text: oklch(0.18 0.01 220);
+    --text2: oklch(0.25 0.01 220);
+    --text3: oklch(0.4 0.01 220);
+    --text4: oklch(0.5 0.01 220);
+    --text5: oklch(0.55 0.01 220);
+    --text6: oklch(0.6 0.01 220);
+    --text7: oklch(0.5 0.01 220);
+    --accent: oklch(0.55 0.14 85);
+    --accent-hover: oklch(0.5 0.16 85);
+    --accent-bg: oklch(0.55 0.14 85 / 0.12);
+    --danger: oklch(0.5 0.12 15);
+    --danger-hover: oklch(0.45 0.14 15);
+    --danger-bg: oklch(0.92 0.04 15);
+    --success-bg: oklch(0.92 0.06 150);
+    --success-text: oklch(0.4 0.1 150);
+    --dirty-bg: oklch(0.92 0.04 40);
+    --dirty-text: oklch(0.45 0.1 40);
+    --overlay: oklch(0 0 0 / 0.15);
+    --overlay-btn: oklch(1 0 0 / 0.85);
+    --shadow: oklch(0 0 0 / 0.1);
+    --shadow-lg: oklch(0 0 0 / 0.15);
+    --login-btn-bg: oklch(0.2 0.01 220);
+    --login-btn-text: oklch(0.95 0 0);
+    --avatar-text: oklch(0.15 0 0);
+    --upload-hover-bg: oklch(0.55 0.14 85 / 0.08);
+    --hover-bg: oklch(0.9 0.005 220);
+    --hover-bg2: oklch(0.88 0.005 220);
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.4s ease-out;
+}
+
+.animate-fade-in-fast {
+  animation: fadeIn 0.15s ease-out;
+}
+
+.animate-fade-in-slow {
+  animation: fadeIn 0.6s ease-out;
+}
+
+.skeleton {
+  animation: pulse 1.6s ease-in-out infinite;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: var(--accent);
 }

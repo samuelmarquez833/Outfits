@@ -22,3 +22,4 @@ Aprender haciendo: yo escribo y pruebo, tú guías
   - ¿Sabrías cómo abordarlo, aunque no sepas hacerlo exactamente?
 - Si respondo no a alguna, guíame paso a paso en vez de hacerlo por mí.
 - Si respondo sí a las tres y es repetitivo, entonces sí puedes hacerlo.
+
